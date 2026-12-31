@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Banner.jpg" alt="Titasari Technology Banner" width="100%">
+</p>
+
 ## Hi there 👋
 
 <!--
